@@ -1,0 +1,27 @@
+{
+ "files": {
+  "llama.dll": "a2690cc5c6bd0e5798cfa06b2342b3b446d26a17003dcf367afe60560db76ad0",
+  "ggml-cuda.dll": "aa5877cf868fb32535dc7ea1541f69b1daf3f809f1987a9787635ca3e1bfbed8"
+ },
+ "env": {},
+ "settings": {
+  "tag": "ix-512-q4_0-512-base",
+  "sizes": [
+   1,
+   16,
+   64,
+   128,
+   256,
+   384,
+   508
+  ],
+  "seed": 83,
+  "cold": 64,
+  "predict": 256,
+  "trials": 3,
+  "essay": 600,
+  "essays": 2,
+  "cpus": [],
+  "dlls": {}
+ }
+}

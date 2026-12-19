@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Generation speed in tokens per second against input tokens, llama.cpp (upstream), llama.cpp (Unsloth fork) and Sabotenic-PHOTON">
+<rect x="0" y="0" width="800" height="500" fill="#ffffff"/>
+<g id="grid" stroke="#e6e6e6" stroke-width="1" shape-rendering="crispEdges">
+<line x1="70" y1="369.33" x2="776" y2="369.33"/>
+<line x1="70" y1="298.67" x2="776" y2="298.67"/>
+<line x1="70" y1="228.00" x2="776" y2="228.00"/>
+<line x1="70" y1="157.33" x2="776" y2="157.33"/>
+<line x1="70" y1="86.67" x2="776" y2="86.67"/>
+<line x1="90.76" y1="16" x2="90.76" y2="440"/>
+<line x1="256.88" y1="16" x2="256.88" y2="440"/>
+<line x1="423.00" y1="16" x2="423.00" y2="440"/>
+<line x1="589.12" y1="16" x2="589.12" y2="440"/>
+<line x1="755.24" y1="16" x2="755.24" y2="440"/>
+</g>
+<g id="llama-cpp-unsloth-line">
+<polyline points="92.06,164.01 111.53,178.14 173.82,221.00 256.88,259.87 423.00,309.16 589.12,339.62 750.04,357.32" fill="none" stroke="#2a78d6" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="llama-cpp-upstream-line">
+<polyline points="92.06,154.22 111.53,174.22 173.82,214.64 256.88,254.75 423.00,305.06 589.12,336.33 750.04,355.31" fill="none" stroke="#1baf7a" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="sabotenic-photon-line">
+<polyline points="92.06,47.06 111.53,67.83 173.82,99.85 256.88,137.37 423.00,132.11 589.12,161.64 750.04,182.03" fill="none" stroke="#eb6834" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="llama-cpp-unsloth-points">
+<rect x="87.63" y="159.58" width="8.86" height="8.86" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="107.10" y="173.71" width="8.86" height="8.86" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="169.39" y="216.57" width="8.86" height="8.86" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="252.45" y="255.44" width="8.86" height="8.86" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="418.57" y="304.73" width="8.86" height="8.86" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="584.69" y="335.19" width="8.86" height="8.86" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="745.61" y="352.89" width="8.86" height="8.86" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+</g>
+<g id="llama-cpp-upstream-points">
+<circle cx="92.06" cy="154.22" r="5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="111.53" cy="174.22" r="5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="173.82" cy="214.64" r="5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="256.88" cy="254.75" r="5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="423.00" cy="305.06" r="5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="589.12" cy="336.33" r="5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="750.04" cy="355.31" r="5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+</g>
+<g id="sabotenic-photon-points">
+<polygon points="92.06,39.79 98.36,50.70 85.76,50.70" fill="#eb6834" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="111.53,60.56 117.83,71.47 105.23,71.47" fill="#eb6834" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="173.82,92.58 180.12,103.49 167.52,103.49" fill="#eb6834" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="256.88,130.10 263.18,141.01 250.58,141.01" fill="#eb6834" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="423.00,124.84 429.30,135.75 416.70,135.75" fill="#eb6834" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="589.12,154.37 595.42,165.28 582.82,165.28" fill="#eb6834" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="750.04,174.76 756.34,185.67 743.74,185.67" fill="#eb6834" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+</g>
+<g id="axes">
+<g stroke="#333333" stroke-width="1" shape-rendering="crispEdges">
+<rect x="70" y="16" width="706" height="424" fill="none"/>
+<line x1="65" y1="440.00" x2="70" y2="440.00"/>
+<line x1="65" y1="369.33" x2="70" y2="369.33"/>
+<line x1="65" y1="298.67" x2="70" y2="298.67"/>
+<line x1="65" y1="228.00" x2="70" y2="228.00"/>
+<line x1="65" y1="157.33" x2="70" y2="157.33"/>
+<line x1="65" y1="86.67" x2="70" y2="86.67"/>
+<line x1="65" y1="16.00" x2="70" y2="16.00"/>
+<line x1="90.76" y1="440" x2="90.76" y2="445"/>
+<line x1="256.88" y1="440" x2="256.88" y2="445"/>
+<line x1="423.00" y1="440" x2="423.00" y2="445"/>
+<line x1="589.12" y1="440" x2="589.12" y2="445"/>
+<line x1="755.24" y1="440" x2="755.24" y2="445"/>
+</g>
+<text x="61.00" y="444.00" font-size="12" fill="#444444" text-anchor="end">0</text>
+<text x="61.00" y="373.33" font-size="12" fill="#444444" text-anchor="end">20</text>
+<text x="61.00" y="302.67" font-size="12" fill="#444444" text-anchor="end">40</text>
+<text x="61.00" y="232.00" font-size="12" fill="#444444" text-anchor="end">60</text>
+<text x="61.00" y="161.33" font-size="12" fill="#444444" text-anchor="end">80</text>
+<text x="61.00" y="90.67" font-size="12" fill="#444444" text-anchor="end">100</text>
+<text x="61.00" y="20.00" font-size="12" fill="#444444" text-anchor="end">120</text>
+<text x="90.76" y="461.00" font-size="12" fill="#444444" text-anchor="middle">0</text>
+<text x="256.88" y="461.00" font-size="12" fill="#444444" text-anchor="middle">128K</text>
+<text x="423.00" y="461.00" font-size="12" fill="#444444" text-anchor="middle">256K</text>
+<text x="589.12" y="461.00" font-size="12" fill="#444444" text-anchor="middle">384K</text>
+<text x="755.24" y="461.00" font-size="12" fill="#444444" text-anchor="middle">512K</text>
+<text x="423.00" y="488.00" font-size="13" fill="#1a1a1a" text-anchor="middle">Input tokens (tok)</text>
+<text x="22.00" y="228.00" font-size="13" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 22 228.00)">Generation speed (tok/s)</text>
+</g>
+<g id="legend">
+<rect x="579.50" y="24.5" width="188" height="72" rx="2" fill="#ffffff" stroke="#cccccc" stroke-width="1"/>
+<line x1="587.50" y1="40.5" x2="611.50" y2="40.5" stroke="#1baf7a" stroke-width="2.25" stroke-linecap="round"/>
+<circle cx="599.50" cy="40.50" r="5" fill="#1baf7a" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="619.50" y="44.50" font-size="12" fill="#1a1a1a" text-anchor="start">llama.cpp (upstream)</text>
+<line x1="587.50" y1="60.5" x2="611.50" y2="60.5" stroke="#2a78d6" stroke-width="2.25" stroke-linecap="round"/>
+<rect x="595.07" y="56.07" width="8.86" height="8.86" fill="#2a78d6" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="619.50" y="64.50" font-size="12" fill="#1a1a1a" text-anchor="start">llama.cpp (Unsloth fork)</text>
+<line x1="587.50" y1="80.5" x2="611.50" y2="80.5" stroke="#eb6834" stroke-width="2.25" stroke-linecap="round"/>
+<polygon points="599.50,73.23 605.80,84.14 593.20,84.14" fill="#eb6834" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="619.50" y="84.50" font-size="12" fill="#1a1a1a" text-anchor="start">Sabotenic-PHOTON</text>
+</g>
+</svg>

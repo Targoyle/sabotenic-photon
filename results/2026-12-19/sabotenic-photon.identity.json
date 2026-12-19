@@ -1,0 +1,59 @@
+{
+ "files": {
+  "llama.dll": "de0b711446b7ccae3af33386c60d5f163ca7c7d1d9b155a4f1886cc36b26f834",
+  "ggml-cuda.dll": "481990de5ffaecc3454d432917cff95fb3242df54fb1ce8e259f694ab84a0f5f"
+ },
+ "env": {
+  "GGML_PHOTON_CTRL": "2",
+  "GGML_PHOTON_MIX1": "2",
+  "GGML_PHOTON_PREP": "1",
+  "GGML_PHOTON_PROJ": "1",
+  "GGML_PHOTON_REFINE": "0",
+  "LLAMA_PHOTON_BPE_CACHE": "0",
+  "LLAMA_PHOTON_DIST": "1",
+  "LLAMA_PHOTON_GPU_DIST": "1",
+  "LLAMA_PHOTON_GPU_STATS": "1",
+  "LLAMA_PHOTON_HISTORY": "1",
+  "LLAMA_PHOTON_PARTS": "18",
+  "LLAMA_PHOTON_SIMD": "1",
+  "LLAMA_PHOTON_SPAN": "1",
+  "LLAMA_PHOTON_TOOL_GREEDY": "1",
+  "OMP_NUM_THREADS": "1"
+ },
+ "settings": {
+  "tag": "ix-512-q4_0-512-expert3x2",
+  "sizes": [
+   1,
+   16,
+   64,
+   128,
+   256,
+   384,
+   508
+  ],
+  "seed": 83,
+  "cold": 64,
+  "predict": 256,
+  "trials": 3,
+  "essay": 600,
+  "essays": 2,
+  "cpus": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18
+  ],
+  "dlls": {
+   "llama-common.dll": "279e15afc4a3d82347efada4746ce6c21cc69193dcd9f79e91b177bf510cf2c5",
+   "llama-server-impl.dll": "4cfd0626ac3216aa36f46ab66c0ae5e37d132dbf005a018e89522ce0ab34eaf6",
+   "llama-server.exe": "1c75a97010c0864cd1dfd7a9f8ca4d0c8bd55f6b7208d3923d58566f45c7cdc8",
+   "mtmd.dll": "e238b508f5547188a0701b53a9481411826c6af6b80abf66fbc305a017f7db74"
+  }
+ }
+}

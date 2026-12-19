@@ -1,0 +1,1344 @@
+{
+ "tag": "b13171-mix-fb9792b",
+ "tag_commit": "393a98b70d8e7f5bb898b01561634447e2a572bb",
+ "base": "b13171",
+ "base_commit": "88405c1afe4557e6e90e078650d94d61a3a568aa",
+ "set_hash": "fb9792b",
+ "worktree": "b13171-mix-fb9792b-tree",
+ "branch": "local/b13171-mix-fb9792b",
+ "git": "git version 2.54.0.windows.1",
+ "commit_date": "2026-12-13T15:53:03-08:00",
+ "identity": "local <local@invalid>",
+ "head_commit": "4328ece2b1492ef65ab9fad919eeced3c2aabbd3",
+ "head_short": "4328ece2b",
+ "head_tree": "2289e7eb12225b8af070a2703c24812a4fc549e0",
+ "ggml_tree": "f817f2ff37aab2a72062c97500aba536b8c70106",
+ "reconciled_op_counts": true,
+ "checks": {
+  "merge_checks": {
+   "rc": 0,
+   "out": "merge_checks: scanned 24 python and 227 c++ files\nmerge_checks: clean"
+  },
+  "pin_contract": {
+   "rc": 0,
+   "tail": "line(s) accounted for\nok   unslothai#564: 0 file(s) with new symbols, 132 line(s) accounted for\nok   unslothai#565: 0 file(s) with new symbols, 69 line(s) accounted for\nok   unslothai#568: 1 file(s) with new symbols, 555 line(s) accounted for\nok   unslothai#573: 0 file(s) with new symbols, 165 line(s) accounted for\nok   unslothai#575: 0 file(s) with new symbols, 17 line(s) accounted for\nok   unslothai#577: 0 file(s) with new symbols, 16 line(s) accounted for\nok   unslothai#578: 0 file(s) with new symbols, 23 line(s) accounted for\nok   unslothai#579: 0 file(s) with new symbols, 39 line(s) accounted for\nok   unslothai#581: 0 file(s) with new symbols, 30 line(s) accounted for\nok   unslothai#582: 0 file(s) with new symbols, 92 line(s) accounted for\nok   unslothai#580: 0 file(s) with new symbols, 32 line(s) accounted for\nok   unslothai#583: 1 file(s) with new symbols, 344 line(s) accounted for\nok   unslothai#584: 0 file(s) with new symbols, 401 line(s) accounted for\nok   unslothai#585: 0 file(s) with new symbols, 141 line(s) accounted for\nok   unslothai#586: 0 file(s) with new symbols, 92 line(s) accounted for\nok   unslothai#569: 0 file(s) with new symbols, 53 line(s) accounted for\nok   unslothai#588: 2 file(s) with new symbols, 1105 line(s) accounted for\nok   unslothai#589: 0 file(s) with new symbols, 169 line(s) accounted for\nok   unslothai#591: 0 file(s) with new symbols, 34 line(s) accounted for\nok   unslothai#592: 0 file(s) with new symbols, 15 line(s) accounted for\nok   unslothai#593: 0 file(s) with new symbols, 62 line(s) accounted for\nok   unslothai#596: 0 file(s) with new symbols, 58 line(s) accounted for\nok   unslothai#597: 0 file(s) with new symbols, 3 line(s) accounted for\nok   unslothai#599: 0 file(s) with new symbols, 87 line(s) accounted for\nok   unslothai#600: 0 file(s) with new symbols, 5 line(s) accounted for\nok   unslothai#601: 0 file(s) with new symbols, 17 line(s) accounted for\nok   unslothai#603: 1 file(s) with new symbols, 1041 line(s) accounted for\nok   unslothai#605: 0 file(s) with new symbols, 238 line(s) accounted for\nok   unslothai#606: 0 file(s) with new symbols, 8 line(s) accounted for\nok   unslothai#607: 0 file(s) with new symbols, 20 line(s) accounted for\nok   unslothai#608: 0 file(s) with new symbols, 29 line(s) accounted for\nok   unslothai#610: 0 file(s) with new symbols, 118 line(s) accounted for\nok   unslothai#611: 0 file(s) with new symbols, 78 line(s) accounted for\nok   unslothai#612: 0 file(s) with new symbols, 216 line(s) accounted for\nok   unslothai#613: 0 file(s) with new symbols, 33 line(s) accounted for\nok   unslothai#614: 0 file(s) with new symbols, 56 line(s) accounted for\nok   unslothai#615: 1 file(s) with new symbols, 299 line(s) accounted for\nok   unslothai#616: 1 file(s) with new symbols, 279 line(s) accounted for\nok   unslothai#617: 2 file(s) with new symbols, 702 line(s) accounted for\nok   unslothai#618: 0 file(s) with new symbols, 565 line(s) accounted for\n\nall 146 pins are intact in the merged tree"
+  }
+ },
+ "made_at": "2026-12-14T12:15:49+00:00",
+ "prs": [
+  {
+   "order": 1,
+   "repo": "ggml-org/llama.cpp",
+   "number": 24423,
+   "sha": "1093adc1d29917ea740f5bd21cde3e0d6bda3909",
+   "subject": "Fix merge conflicts",
+   "merge": "clean",
+   "head": "afd3345cb66cc300f02b92b5c08302430214ab74"
+  },
+  {
+   "order": 2,
+   "repo": "unslothai/llama.cpp",
+   "number": 378,
+   "sha": "28cc4c74d564a05ada658305c7f0ed6a3f56ab1f",
+   "subject": "Fix merge conflicts",
+   "merge": "additive",
+   "head": "b99281aa2710dd5212d69db2b6f2ef08d405b973"
+  },
+  {
+   "order": 3,
+   "repo": "unslothai/llama.cpp",
+   "number": 405,
+   "sha": "d01a4ebffc1862a3fa71cd87beb82abebef05a50",
+   "subject": "Merge branch 'dspark-405-combined' (440145f16) into inkling2-dspark-0a9105de4",
+   "merge": "additive",
+   "head": "af0b509ef179a13af83ba50ec5cd5c4f19a799ee"
+  },
+  {
+   "order": 4,
+   "repo": "unslothai/llama.cpp",
+   "number": 395,
+   "sha": "7c941b25503a48e4df72187237d5a19a553ef13e",
+   "subject": "Fix merge conflicts",
+   "merge": "clean",
+   "head": "5185b7dd2d77ce590b9b62fbdf6ff44e5289afef"
+  },
+  {
+   "order": 5,
+   "repo": "unslothai/llama.cpp",
+   "number": 396,
+   "sha": "bccec3755da662c38ed6336db49439dd341933e1",
+   "subject": "Fix merge conflicts",
+   "merge": "clean",
+   "head": "746e719888085463f0089567850ccb36376c9ba8"
+  },
+  {
+   "order": 6,
+   "repo": "unslothai/llama.cpp",
+   "number": 397,
+   "sha": "1895b6e1e8082267772b26432bf593b34e2d842f",
+   "subject": "Reduce comments",
+   "merge": "clean",
+   "head": "08b8a04862b1a780da41509fce36915eb21fdf4c"
+  },
+  {
+   "order": 7,
+   "repo": "unslothai/llama.cpp",
+   "number": 385,
+   "sha": "81d72fc723924a066fedd2e6c5daac97b7128c79",
+   "subject": "Fix merge conflicts",
+   "merge": "additive",
+   "head": "92b7249c5efb1201afb83b2f9fa413aa8c1e2b1e"
+  },
+  {
+   "order": 8,
+   "repo": "unslothai/llama.cpp",
+   "number": 386,
+   "sha": "b460739b9694985b83c7824d10465503fb50c144",
+   "subject": "tests : the Inkling 2 loop controller and short conv over shared norms and transposes",
+   "merge": "additive",
+   "head": "31c2157493ef33b9cac17358f2025733d439edee"
+  },
+  {
+   "order": 9,
+   "repo": "unslothai/llama.cpp",
+   "number": 431,
+   "sha": "55f1b1d029ec6391c70410e86912c51456297da7",
+   "subject": "Merge the pinned #386 head (5eeb02db3) with b13145 into inkling2-metal-banded",
+   "merge": "clean",
+   "head": "eddbe0085fbdb42903f06f5bc49016d9a10bb3e3"
+  },
+  {
+   "order": 10,
+   "repo": "unslothai/llama.cpp",
+   "number": 70,
+   "sha": "70af2a4db8fe61a81a1db5844832f80338897c94",
+   "subject": "Fix merge conflicts",
+   "merge": "additive",
+   "head": "1b02ab5cc4c473acd585e42a44a0742dbb02c942"
+  },
+  {
+   "order": 11,
+   "repo": "unslothai/llama.cpp",
+   "number": 61,
+   "sha": "5cadbe8c09173910a77978c8eeb89ba0a13bd05b",
+   "subject": "sycl : report IQ1_XS/XXS/XXXS as unsupported",
+   "merge": "additive",
+   "head": "d38e36630d9d262f42b6f4ec5283474ae1bece0d"
+  },
+  {
+   "order": 12,
+   "repo": "unslothai/llama.cpp",
+   "number": 95,
+   "sha": "5e475ce882b872812e6166b39aaa0df8cf8418a7",
+   "subject": "tests : sampling: check penalties ignore out of range history ids without touching memory outside cur_p",
+   "merge": "clean",
+   "head": "b917a69118e88a808b624395361604a02d93c978"
+  },
+  {
+   "order": 13,
+   "repo": "unslothai/llama.cpp",
+   "number": 158,
+   "sha": "fb9b9462041ad58cde9a274e7984c3c6fb01b279",
+   "subject": "Merge b11609: route the host buffer check through ggml_cuda_pinned_memory_disabled()",
+   "merge": "clean",
+   "head": "eda47c871660ce26f8975c1e608cc308f743eec8"
+  },
+  {
+   "order": 14,
+   "repo": "unslothai/llama.cpp",
+   "number": 157,
+   "sha": "fec8345236dabf35b3516a1ae6c120b03c013646",
+   "subject": "Fix merge conflicts",
+   "merge": "clean",
+   "head": "76c767676fcb1674f184a0474d379a13e3f57409"
+  },
+  {
+   "order": 15,
+   "repo": "unslothai/llama.cpp",
+   "number": 149,
+   "sha": "efa8b0e689ac8ba13f5840d9c26aa227ffd07153",
+   "subject": "HIP: warn about managed memory only once it was allocated",
+   "merge": "clean",
+   "head": "cb4c3b16d08defbe74fbeb8f3f08d98b57320903"
+  },
+  {
+   "order": 16,
+   "repo": "unslothai/llama.cpp",
+   "number": 176,
+   "sha": "95de917806d436e3a70010daaa34078236964a96",
+   "subject": "Fix merge conflicts",
+   "merge": "additive",
+   "head": "810b85a8fe8fa4efad0957331131d48da8096383"
+  },
+  {
+   "order": 17,
+   "repo": "unslothai/llama.cpp",
+   "number": 239,
+   "sha": "4e2ed324d0cc10677e6a68f069a26a9a4579b57b",
+   "subject": "tests : test the glm5next alias without changing the fixture writer",
+   "merge": "additive",
+   "head": "b245160b89eb5ffc18cfd39dd588be19bba291be"
+  },
+  {
+   "order": 18,
+   "repo": "unslothai/llama.cpp",
+   "number": 240,
+   "sha": "f9fc9fe0da6f5ed3ee84f3da7b34728562022f4d",
+   "subject": "qwen4exp : measure a shared MTP head during memory fitting",
+   "merge": "clean",
+   "head": "591ac3d0520847667f0e584028aac329514e4aa2"
+  },
+  {
+   "order": 19,
+   "repo": "unslothai/llama.cpp",
+   "number": 241,
+   "sha": "aab1d3829a31b76bae5ff74e0e5e1e1a840b10aa",
+   "subject": "Reduce comments",
+   "merge": "clean",
+   "head": "7e4f9e43bbd2997e5b1a6abd47a3d49a8891b95b"
+  },
+  {
+   "order": 20,
+   "repo": "unslothai/llama.cpp",
+   "number": 243,
+   "sha": "56c1ea0fba58640287d1df0e1264dce6a67aa11e",
+   "subject": "Reduce comments",
+   "merge": "clean",
+   "head": "177a429c9ee5f2021cb9bfda42ffce92bf2c4589"
+  },
+  {
+   "order": 21,
+   "repo": "unslothai/llama.cpp",
+   "number": 251,
+   "sha": "3765e1844d743f819c55091e2939e014c6fd006c",
+   "subject": "Merge the #421 looped layer lookup fix (71a5c4b82) into the fit and MoE cache load fill pin",
+   "merge": "additive",
+   "head": "aebfd7a9b7c554df8326a3503ad7c2b46b292ef5"
+  },
+  {
+   "order": 22,
+   "repo": "unslothai/llama.cpp",
+   "number": 264,
+   "sha": "8c8e003e248227e2a0079bc749dd9a4983503c9f",
+   "subject": "Merge tag b13033 (upstream d270642 lets MUL_MAT_ID skip the slots with id -1)",
+   "merge": "clean",
+   "head": "409deca89395bdb9cc89c1a7797c2c0516116c86"
+  },
+  {
+   "order": 23,
+   "repo": "unslothai/llama.cpp",
+   "number": 266,
+   "sha": "84a8fc1b862242dd061630c06925aae48167f052",
+   "subject": "tests : test-mmap-populate-budget: keep the Linux only constants and helper under __linux__",
+   "merge": "additive",
+   "head": "21048cb3dfa355ea08d71c62b80bf85f03b0ed68"
+  },
+  {
+   "order": 24,
+   "repo": "unslothai/llama.cpp",
+   "number": 283,
+   "sha": "644ca7d817b8a591c61dee2e17778b43b1ecf3eb",
+   "subject": "server : keep the penalize_prompt comments on one line",
+   "merge": "clean",
+   "head": "ee2f7b6fe15b9001b88146b56fabd52249980842"
+  },
+  {
+   "order": 25,
+   "repo": "unslothai/llama.cpp",
+   "number": 332,
+   "sha": "d545ffedd3dbc06beb89ef4c93372a480476f2ce",
+   "subject": "Fix merge conflicts",
+   "merge": "additive",
+   "head": "ae4dad8dfe9a651ab05fdd7fc41e8fcf330a55c6"
+  },
+  {
+   "order": 26,
+   "repo": "unslothai/llama.cpp",
+   "number": 304,
+   "sha": "938e6729b0b30292d7839cd1cc2c8ab5b4374304",
+   "subject": "Fix merge conflicts",
+   "merge": "clean",
+   "head": "674753f2ba788fedef8d5aa1673ebe5a818778c8"
+  },
+  {
+   "order": 27,
+   "repo": "unslothai/llama.cpp",
+   "number": 311,
+   "sha": "819e95b316743cd2ed7bb54b68f52f5ca1ea820a",
+   "subject": "chat : end Beam analysis on <|constrain|> header variants",
+   "merge": "clean",
+   "head": "22bb6671c29b490fa725cb896930c3d16fd21ebf"
+  },
+  {
+   "order": 28,
+   "repo": "unslothai/llama.cpp",
+   "number": 320,
+   "sha": "43350ec0a7996e184e4e1811ca943ba52e27c027",
+   "subject": "Fix merge conflicts",
+   "merge": "clean",
+   "head": "129075808a13484ef1aa049dbe9756373f14fed7"
+  },
+  {
+   "order": 29,
+   "repo": "unslothai/llama.cpp",
+   "number": 328,
+   "sha": "02428e283cb078eb320deeda71ff599278bd4927",
+   "subject": "Trim comments",
+   "merge": "clean",
+   "head": "34055f3699ba53e24d5cac564f40b76d44c34016"
+  },
+  {
+   "order": 30,
+   "repo": "unslothai/llama.cpp",
+   "number": 335,
+   "sha": "b240c56069c24a87272f76be2678d04400d39ef8",
+   "subject": "llama : flag the outputs of every backend sampling chain",
+   "merge": "additive",
+   "head": "43209f1f719de4df58ef8cb83c7614ea860f0cf6"
+  },
+  {
+   "order": 31,
+   "repo": "unslothai/llama.cpp",
+   "number": 376,
+   "sha": "f12ce09a08c9aea37588245a5124645e1fe79bda",
+   "subject": "llama-mmap: release offloaded weight pages from the working set on Windows",
+   "merge": "clean",
+   "head": "3bc2708887977b8c313540831f44d40685e9f82c"
+  },
+  {
+   "order": 32,
+   "repo": "unslothai/llama.cpp",
+   "number": 400,
+   "sha": "37cc7543cee8dc0417336a640c4013a186ac35eb",
+   "subject": "Reduce comments",
+   "merge": "clean",
+   "head": "8c147a79b8d389d30a686592a4669ce181613aaf"
+  },
+  {
+   "order": 33,
+   "repo": "unslothai/llama.cpp",
+   "number": 418,
+   "sha": "9991bfb38385e6badc206b0be08cad782737e9d1",
+   "subject": "CUDA: rename the Blackwell flat concat kernel so it builds beside upstream's concat_non_cont_flat (ggml-org#33389)",
+   "merge": "clean",
+   "head": "73da86b69280ec129afbc674860660d20cca2dc4"
+  },
+  {
+   "order": 34,
+   "repo": "unslothai/llama.cpp",
+   "number": 415,
+   "sha": "5f785cd13f86a6875398cbcfbe82339a20dc5c8c",
+   "subject": "Reduce comments",
+   "merge": "clean",
+   "head": "2539ea66f2f4ddafa5f442b63b0cb171f243e6e3"
+  },
+  {
+   "order": 35,
+   "repo": "unslothai/llama.cpp",
+   "number": 417,
+   "sha": "7e68d83f9fbf634f712c2d39acb0f671c81aa3f3",
+   "subject": "Reduce comments",
+   "merge": "clean",
+   "head": "de8f50377539079c0d7cbc5618fcaf69c9b3163f"
+  },
+  {
+   "order": 36,
+   "repo": "unslothai/llama.cpp",
+   "number": 411,
+   "sha": "bd3c300683463d901ac0959e454887f740fe807b",
+   "subject": "Reduce comments",
+   "merge": "clean",
+   "head": "e4bad93c2b7ec4499be9819a383cc972397654fa"
+  },
+  {
+   "order": 37,
+   "repo": "unslothai/llama.cpp",
+   "number": 412,
+   "sha": "5fdf62fd907c6b0c280bd142fa86f8df10429156",
+   "subject": "Fix merge conflicts",
+   "merge": "additive",
+   "head": "5361aba41ace2431433b09087755b13462c38d1f"
+  },
+  {
+   "order": 38,
+   "repo": "unslothai/llama.cpp",
+   "number": 414,
+   "sha": "9195435ce7addcfaec9dee8a48f7b69555a673d5",
+   "subject": "Fix merge conflicts",
+   "merge": "additive",
+   "head": "3ea87ca9f6518139a2f52ec3eb32a307278f677d"
+  },
+  {
+   "order": 39,
+   "repo": "unslothai/llama.cpp",
+   "number": 416,
+   "sha": "d072d2dead9e64f27795926aff15403a20421608",
+   "subject": "Reduce comments",
+   "merge": "additive",
+   "head": "e206a19aa303ae6adece3032914c094d037f8974"
+  },
+  {
+   "order": 40,
+   "repo": "unslothai/llama.cpp",
+   "number": 421,
+   "sha": "71a5c4b8200687fe33df51b1918d281f24f30a04",
+   "subject": "llama : MoE cache: look up a looped layer as its owner within the graph",
+   "merge": "clean",
+   "head": "e206a19aa303ae6adece3032914c094d037f8974"
+  },
+  {
+   "order": 41,
+   "repo": "unslothai/llama.cpp",
+   "number": 429,
+   "sha": "65a6d3f7d10e1a29fc1890d8ab32792b50657672",
+   "subject": "server : --cache-ram auto: do not subtract resident mmap weights on macOS either",
+   "merge": "clean",
+   "head": "998db20099a6036feb90d06f64a1b374db0f21f2"
+  },
+  {
+   "order": 42,
+   "repo": "unslothai/llama.cpp",
+   "number": 447,
+   "sha": "0bc8e1c228d2416f7a12c16cbdd36d71ec0a34d3",
+   "subject": "sampling : run the expf4 probe with FP exceptions masked so caller traps and flags are untouched",
+   "merge": "clean",
+   "head": "f7b61ab7a95da54ca1e9f01412a6e7926410ec28"
+  },
+  {
+   "order": 43,
+   "repo": "unslothai/llama.cpp",
+   "number": 448,
+   "sha": "410a1ff30e110f74ab05fa8eaa5076d7ddd89c88",
+   "subject": "Fix merge conflicts",
+   "merge": "clean",
+   "head": "227ee0fa261f7cbdb88e41d8a77e353e815da034"
+  },
+  {
+   "order": 44,
+   "repo": "unslothai/llama.cpp",
+   "number": 459,
+   "sha": "526d2e4e4e9ae4ab4af39d5f83e8f20420093711",
+   "subject": "Tighten comments",
+   "merge": "clean",
+   "head": "224e30d3b1df8000762bebfe35dd4b35d1f1a7eb"
+  },
+  {
+   "order": 45,
+   "repo": "unslothai/llama.cpp",
+   "number": 460,
+   "sha": "5c5d91b6c02addd4f85b08bc6a79e9e46e2637be",
+   "subject": "CUDA: send src1 views MMVF can not read in pairs to cuBLAS on every path",
+   "merge": "clean",
+   "head": "108349f25d2713c0fb4f2634e91ce00dc469a247"
+  },
+  {
+   "order": 46,
+   "repo": "unslothai/llama.cpp",
+   "number": 464,
+   "sha": "f08da2662f278e4159a6720f4643265f899f04d5",
+   "subject": "llama : one default weight scale per weight name",
+   "merge": "clean",
+   "head": "fba0caccc64960b28f41a71e09bd81219ad0bd5f"
+  },
+  {
+   "order": 47,
+   "repo": "unslothai/llama.cpp",
+   "number": 469,
+   "sha": "248dccb8faca60babff4a99abf09c4c5a10c13ac",
+   "subject": "common : sampling : keep the penalties argmax comment on one line",
+   "merge": "clean",
+   "head": "8300e8779fdcf00799bbfaaa5073f4e55250e822"
+  },
+  {
+   "order": 48,
+   "repo": "unslothai/llama.cpp",
+   "number": 566,
+   "sha": "cdc61166cbc5efb9184120b10609c0d41519f280",
+   "subject": "server : attach and park the device argmax at load, reserve the scheduler then",
+   "merge": "clean",
+   "head": "a15992b97650c6b2a3fe04098fc1f606040642c1"
+  },
+  {
+   "order": 49,
+   "repo": "unslothai/llama.cpp",
+   "number": 470,
+   "sha": "fb5d0fb885c9455563a767073b6f89ad2ad88212",
+   "subject": "ggml-cpu : zero-initialize the per-row accumulators of the multi-row dots",
+   "merge": "clean",
+   "head": "fd6be9aef56876341d2568167962185d28f069f3"
+  },
+  {
+   "order": 50,
+   "repo": "unslothai/llama.cpp",
+   "number": 268,
+   "sha": "37c6898b0b61af20a4627634bd74ebb3e6b49d9b",
+   "subject": "llama : drop the locked source pages after the MoE cache copies memory-mapped experts",
+   "merge": "clean",
+   "head": "8208d32cabfe0ff11fb3f76681fcc2ceac8747b0"
+  },
+  {
+   "order": 51,
+   "repo": "unslothai/llama.cpp",
+   "number": 259,
+   "sha": "fdc1190b3dadce7c5fe3364898ba9e0ae6e30d2e",
+   "subject": "Merge the pinned #268 head (82a67aab6) with b13146 into moe-cache-stats",
+   "merge": "clean",
+   "head": "8ca233e7ee261e72e5c4a1692c0214553178389d"
+  },
+  {
+   "order": 52,
+   "repo": "unslothai/llama.cpp",
+   "number": 471,
+   "sha": "94e8c9498f03602e4a8e9554df489850ed418418",
+   "subject": "CUDA: skip fully masked KV cells in the vector flash attention kernel",
+   "merge": "clean",
+   "head": "a6246d739b9072413ee89353b54ace403655a620"
+  },
+  {
+   "order": 53,
+   "repo": "unslothai/llama.cpp",
+   "number": 486,
+   "sha": "2893416f1805446328386d3be2308ceb50ab9952",
+   "subject": "Keep the cuMemSetAccess retry comment on one line",
+   "merge": "clean",
+   "head": "aaf05a4a07b53838c8e37b0f886950d7204addf2"
+  },
+  {
+   "order": 54,
+   "repo": "unslothai/llama.cpp",
+   "number": 487,
+   "sha": "4d25ea435747f6c9127a185999754a53329b04fb",
+   "subject": "llama : shorten the MoE cache bank limit comment",
+   "merge": "additive",
+   "head": "bc89c71473d6ed66c4d4a0d6f04f2f56223d1445"
+  },
+  {
+   "order": 55,
+   "repo": "unslothai/llama.cpp",
+   "number": 489,
+   "sha": "4a28c2cb25f7d64768077148ee375ee5614156b5",
+   "subject": "fit : cap an integrated GPU at the host memory left after the resident input layer",
+   "merge": "clean",
+   "head": "1cbe88465bbe9339540a1b68cb89e824cb5ae5a5"
+  },
+  {
+   "order": 56,
+   "repo": "unslothai/llama.cpp",
+   "number": 490,
+   "sha": "7aceb40bfec88e65adc9fc1b34d38b07b43aec76",
+   "subject": "server : clear the prompt of the slots aborted after a failed decode",
+   "merge": "clean",
+   "head": "db3482b255f57e2e7bb57a154440ef0c042bcbaa"
+  },
+  {
+   "order": 57,
+   "repo": "unslothai/llama.cpp",
+   "number": 491,
+   "sha": "a233212f08168065d7ee7cd12dfde1448788b9ae",
+   "subject": "CUDA: warp-per-row mat-vec for the low-bit K-quants and i-quants",
+   "merge": "clean",
+   "head": "4beda71cfbd3beb9a4428662866459e0a8c26a15"
+  },
+  {
+   "order": 58,
+   "repo": "unslothai/llama.cpp",
+   "number": 493,
+   "sha": "d2a4e6d8ea3d919c4ad7431a7d6e5f4428785f6e",
+   "subject": "llama : shorten the qwen4exp MTP indexer cache comment",
+   "merge": "clean",
+   "head": "d7f33b20dd6fedfb4464114bb24f773b3c85f059"
+  },
+  {
+   "order": 59,
+   "repo": "unslothai/llama.cpp",
+   "number": 494,
+   "sha": "811eeecfcf426f5cd15b1dcfcbc07ba11a31a532",
+   "subject": "server : MTP drafts default to 2 for the Qwen4-35B-A3B shape",
+   "merge": "clean",
+   "head": "d255bffddff13d3b79f49bcf162dc05abdbcff2e"
+  },
+  {
+   "order": 60,
+   "repo": "unslothai/llama.cpp",
+   "number": 497,
+   "sha": "97ea3271c9bc8e0625097a81c220194ef8d503aa",
+   "subject": "common : reject false properties that are required or still reachable, bound items: false tuples",
+   "merge": "clean",
+   "head": "ab46a42e1211548f4ae79f42462fafcbe0497394"
+  },
+  {
+   "order": 61,
+   "repo": "unslothai/llama.cpp",
+   "number": 498,
+   "sha": "a45613338b385de7a7456a2ff59d55d66a8f7693",
+   "subject": "common : pick the cgroup mount whose root contains the process's cgroup",
+   "merge": "clean",
+   "head": "7e59cb697a9a5631529947fcc1e094a9d40a857d"
+  },
+  {
+   "order": 62,
+   "repo": "unslothai/llama.cpp",
+   "number": 501,
+   "sha": "d02b0552bbd8e90f152f30b7efc1ab6464369d87",
+   "subject": "Merge b13085: keep upstream's sparse FA rows path for a quantized K/V cache",
+   "merge": "clean",
+   "head": "d2a163f9c2e7573eb3d944a99948ccaa67eaca37"
+  },
+  {
+   "order": 63,
+   "repo": "unslothai/llama.cpp",
+   "number": 502,
+   "sha": "7476a8f370bbe0bf29a9a2f22ce156218d693168",
+   "subject": "kv-cache : keep the merged write for DSV4 caches, which pass global row ids",
+   "merge": "clean",
+   "head": "4d55d13ea32a0e8905f3fee707b4830ffe2a47af"
+  },
+  {
+   "order": 64,
+   "repo": "unslothai/llama.cpp",
+   "number": 504,
+   "sha": "9dfe6ff261dfc0835ae43cabc8e32aea42d58891",
+   "subject": "hc mix: default on from 80 SMs",
+   "merge": "clean",
+   "head": "abf6b67551b371316a1b657e73a98ec9d2c48d81"
+  },
+  {
+   "order": 65,
+   "repo": "unslothai/llama.cpp",
+   "number": 506,
+   "sha": "8853f230bef9853bed3c268b62317e581138dbfd",
+   "subject": "ggml-cpu : one-thread graph on a paused pool applies its priority and affinity to the caller",
+   "merge": "clean",
+   "head": "31dfeb283b0fc1788a6da6a8c4d13c29e03b0d09"
+  },
+  {
+   "order": 66,
+   "repo": "unslothai/llama.cpp",
+   "number": 509,
+   "sha": "e9c430f6e69dd3ca5157151175a25ea7b9a94d09",
+   "subject": "Add the fused mul_mat_vec_f + ADD deps for every column count",
+   "merge": "clean",
+   "head": "00a505b9da02cc904dc2b1f6685ad16281fdc097"
+  },
+  {
+   "order": 67,
+   "repo": "unslothai/llama.cpp",
+   "number": 321,
+   "sha": "47574cd254f5aa4eb011665beddd0cbcfaaa4fc7",
+   "subject": "common : collect the CPU extra buffers through a scope instead of new parameters of the memory probe",
+   "merge": "additive",
+   "head": "93e6786cb9870fa1469372c02c61af846a47615e"
+  },
+  {
+   "order": 68,
+   "repo": "unslothai/llama.cpp",
+   "number": 492,
+   "sha": "3c8a93c9ff9cb41b06b4af743f81c8f3d402e7ee",
+   "subject": "llama : free staging resources on cancelled loads, shorten staging comments",
+   "merge": "clean",
+   "head": "f2c59c5128bf6b63a5011906040f0ea9f19e6200"
+  },
+  {
+   "order": 69,
+   "repo": "unslothai/llama.cpp",
+   "number": 495,
+   "sha": "1ba16634bbed9e60fbe1bbbcb9583b6fc6bc0bd1",
+   "subject": "Merge #492 (3c8a93c9ff9) into pin-mmapdrop-b12966: unmap the tensors uploaded through the staging buffers too",
+   "merge": "clean",
+   "head": "48f10bc514f422a5105f445527073121bf71ee74"
+  },
+  {
+   "order": 70,
+   "repo": "unslothai/llama.cpp",
+   "number": 544,
+   "sha": "e8501d30d45a9d9531dc8b2e2f39046d815daac4",
+   "subject": "qwen4exp: shorten the DFlash tap comments",
+   "merge": "additive",
+   "head": "44f4ad741f11d9c070de1e9a5b97f6268da3badf"
+  },
+  {
+   "order": 71,
+   "repo": "unslothai/llama.cpp",
+   "number": 499,
+   "sha": "7dd048980157db928f4d3a09c2560c23369b6304",
+   "subject": "Merge upstream b13042 into metal-qwen4exp-decode",
+   "merge": "additive",
+   "head": "eef531e903eb910b51860739db05b4cc416d9bdb"
+  },
+  {
+   "order": 72,
+   "repo": "unslothai/llama.cpp",
+   "number": 508,
+   "sha": "96bdf9ab6f10bdcfddf65aeb2536212d9434fef2",
+   "subject": "Merge upstream b13042 into pin-mmvf-bf16-ilp",
+   "merge": "clean",
+   "head": "61f2203fd93ce66604db6abb50041709b8bbd449"
+  },
+  {
+   "order": 73,
+   "repo": "unslothai/llama.cpp",
+   "number": 510,
+   "sha": "1fea77e51512362073dc8243ed3af8e3f6c8f48f",
+   "subject": "CUDA: pass the dst arguments of mm_ids_helper in the grouped MUL_MAT_ID GEMM",
+   "merge": "additive",
+   "head": "af0cd77c9dc504e9ebeb70620c1cb2ae1d1ff2d3"
+  },
+  {
+   "order": 74,
+   "repo": "unslothai/llama.cpp",
+   "number": 511,
+   "sha": "310e3c530eb7236e3e7beb3128e55b335b48c7c8",
+   "subject": "CUDA: bound the fused bias loads inside the prefetch guard so the guard line stays as upstream",
+   "merge": "clean",
+   "head": "e5272e60fa648b8bb0c5972037ad74d1ac0d8aec"
+  },
+  {
+   "order": 75,
+   "repo": "unslothai/llama.cpp",
+   "number": 512,
+   "sha": "38c5c945b72658aec7c2a7d0c7fecdc027c34f4b",
+   "subject": "CUDA: pick the Turing 2-row launch inside the single-column launch helper",
+   "merge": "clean",
+   "head": "07865ae2fdbc61f9d554e41e5e3c952152b2aff3"
+  },
+  {
+   "order": 76,
+   "repo": "unslothai/llama.cpp",
+   "number": 514,
+   "sha": "bfb261cc50bae6a39db1036752f4d2d6fb5c0195",
+   "subject": "Merge #321 (47574cd254f) into r2b-514",
+   "merge": "clean",
+   "head": "02512f007de777877192abb4775f0f883af532a7"
+  },
+  {
+   "order": 77,
+   "repo": "unslothai/llama.cpp",
+   "number": 567,
+   "sha": "0a10100839e4adf0c4110a48f9d3023d0555a4ec",
+   "subject": "common : fit: keep the draft ubatch argument line of the fit as it was, pass false for a block drafter in its own call",
+   "merge": "clean",
+   "head": "82143b335ff296d14da2a7ccb90794f60f47919a"
+  },
+  {
+   "order": 78,
+   "repo": "unslothai/llama.cpp",
+   "number": 515,
+   "sha": "0fff283fd865af60a49c6f8f78f7f96f19ce23e2",
+   "subject": "CUDA: lightning indexer lanes kernel for 4-head decode over long caches",
+   "merge": "clean",
+   "head": "c3b5405cc38c634a41560162338c517f1aa23794"
+  },
+  {
+   "order": 79,
+   "repo": "unslothai/llama.cpp",
+   "number": 516,
+   "sha": "b8b7cd99110ed45b53f173160e3aff92144ad65f",
+   "subject": "ggml-cuda : trim AllReduce P2P comments",
+   "merge": "clean",
+   "head": "9629b0482d3eb002665f075d5a45a995ad032508"
+  },
+  {
+   "order": 80,
+   "repo": "unslothai/llama.cpp",
+   "number": 517,
+   "sha": "0996dc72ab324478750af23d774710aba31ae3e9",
+   "subject": "Merge the pinned #268 head (82a67aab6) with b13146 into pin-moe-layer-major",
+   "merge": "clean",
+   "head": "a5fc19462445e677a86bde298aa2ee506a7b2ac3"
+  },
+  {
+   "order": 81,
+   "repo": "unslothai/llama.cpp",
+   "number": 519,
+   "sha": "ff4128171d12569f2ca1ad68851bf6c0b32409e0",
+   "subject": "CUDA: drop the redundant HIP/MUSA guard inside the one-block top-k kernel",
+   "merge": "clean",
+   "head": "8f67e3e885aa610a523186ec81c0d1c8c2e04950"
+  },
+  {
+   "order": 82,
+   "repo": "unslothai/llama.cpp",
+   "number": 520,
+   "sha": "f08f0900d90b53db6e9e03b5158cd2f14f75104b",
+   "subject": "CUDA: run TOP_K_MASK and the chunked compaction past 16k cells",
+   "merge": "additive",
+   "head": "2fd0b036d56e1fba74ff58cd6bf10559ace9b704"
+  },
+  {
+   "order": 83,
+   "repo": "unslothai/llama.cpp",
+   "number": 521,
+   "sha": "97d465a4eb68d02a483f5f177caab687b984392c",
+   "subject": "Merge the pinned #268 head (82a67aab6) with b13146 into pin-moe-cache-seed-last",
+   "merge": "clean",
+   "head": "ff9b2be765b61a0f84e2a259569cec5717e2679b"
+  },
+  {
+   "order": 84,
+   "repo": "unslothai/llama.cpp",
+   "number": 522,
+   "sha": "4215594db3ca8e92ce2496f731675fc1af1551a6",
+   "subject": "ggml-cuda: pass the MMQ cvt flag beside the fusion args",
+   "merge": "clean",
+   "head": "fdf699cc022d82d664b5ef761ab20feb42419bcd"
+  },
+  {
+   "order": 85,
+   "repo": "unslothai/llama.cpp",
+   "number": 523,
+   "sha": "794cf80c9295e5afbf7093518cddb574a2744457",
+   "subject": "CUDA: one launch for few-row single-column mat-vecs over the same src1",
+   "merge": "additive",
+   "head": "c7b1789c86769d98b8f316092ec206dcc687204a"
+  },
+  {
+   "order": 86,
+   "repo": "unslothai/llama.cpp",
+   "number": 526,
+   "sha": "59133aef3e7de35907eb29175d7abca76b09bdbe",
+   "subject": "server : do not report a dropped draft to the drafter",
+   "merge": "clean",
+   "head": "27f9571e0e9ab9ca4dfed398c40696f0e838e522"
+  },
+  {
+   "order": 87,
+   "repo": "unslothai/llama.cpp",
+   "number": 527,
+   "sha": "06e6ce2c2024541bf910ce639a579e87be6a54a7",
+   "subject": "server : bounds-check batch index remap on a slot termination",
+   "merge": "clean",
+   "head": "b06c1cf693fa7ff06ccd98a504dcdc04a160b421"
+  },
+  {
+   "order": 88,
+   "repo": "unslothai/llama.cpp",
+   "number": 528,
+   "sha": "5c697d0fd084f60b65f62cd2ebd3286ec59461a5",
+   "subject": "qwen4exp : load a row-paired per_layer_token_embd for 256-block table types",
+   "merge": "clean",
+   "head": "c835f81d1bac17626867a88983dd1aac35302596"
+  },
+  {
+   "order": 89,
+   "repo": "unslothai/llama.cpp",
+   "number": 529,
+   "sha": "972b8af0c9a1382eb6146ace378bed1cd4b1ae53",
+   "subject": "CUDA: GGML_CUDA_MMQ_FEW_ARCH=2 forces the A100 few-row table on other GPUs",
+   "merge": "clean",
+   "head": "ebea5829838f71e182e42a3f0f2c36b47aac3123"
+  },
+  {
+   "order": 90,
+   "repo": "unslothai/llama.cpp",
+   "number": 531,
+   "sha": "7952bea5b029aa067f6d09d4d0ef277679e5061c",
+   "subject": "llama : trim small graph cache comments",
+   "merge": "clean",
+   "head": "bcffad847dcfc9f28909e3f7e5550c0e9d2bdbb8"
+  },
+  {
+   "order": 91,
+   "repo": "unslothai/llama.cpp",
+   "number": 553,
+   "sha": "1e22d8f9ad4bd54822cfaa31d33cd408dcca898d",
+   "subject": "Fix merge conflicts",
+   "merge": "clean",
+   "head": "458dd6b69b1f3955a81c3bc2221625aa7ba67298"
+  },
+  {
+   "order": 92,
+   "repo": "unslothai/llama.cpp",
+   "number": 532,
+   "sha": "ae01b3b529c080c6adf5867ab99f26dd1df8643c",
+   "subject": "CUDA: gdn conv fusion stops at SILU when no norm fuses, keeps conv weights allocated",
+   "merge": "additive",
+   "head": "20cf87ecb3942ceed05f17abf62ccaad07014627"
+  },
+  {
+   "order": 93,
+   "repo": "unslothai/llama.cpp",
+   "number": 534,
+   "sha": "f6416a20c965e67e73aeb85d156543b9dbef5bb2",
+   "subject": "CUDA: do not fuse a gated norm whose gate reads the norm itself",
+   "merge": "additive",
+   "head": "3a13b4fe1c4619745bc1928f2e7311968fc3ffcf"
+  },
+  {
+   "order": 94,
+   "repo": "unslothai/llama.cpp",
+   "number": 535,
+   "sha": "28e5aff2871cb0c2540f22867c7d78c1256ff8dd",
+   "subject": "CUDA: keep gate_mul_add exact on HIP",
+   "merge": "additive",
+   "head": "cad96f60dd4373d20d9dce0ede804fe63c46e3d2"
+  },
+  {
+   "order": 95,
+   "repo": "unslothai/llama.cpp",
+   "number": 537,
+   "sha": "b59019c2ec2756525daea1f37b6e401d37db712f",
+   "subject": "CUDA: fork a concurrent region only when its join node is in the evaluated graph",
+   "merge": "clean",
+   "head": "8ab53adfcb3fd285bea2658699ce978b8b7e887d"
+  },
+  {
+   "order": 96,
+   "repo": "unslothai/llama.cpp",
+   "number": 538,
+   "sha": "96a291c6cdc4adc2af38d5776369f676e8c5498c",
+   "subject": "llama : MTP draft head free-memory check: keep 512 MiB (the --fit-target Studio uses), not 1 GiB",
+   "merge": "additive",
+   "head": "6b893e60e49b4c5a84072216add4e380d0a9bb25"
+  },
+  {
+   "order": 97,
+   "repo": "unslothai/llama.cpp",
+   "number": 539,
+   "sha": "724a9647266d901b07df476e2ca4b76adc88fd42",
+   "subject": "CUDA: one launch for several batch-1 Q8_0 x F32 mat-vecs over the same activation",
+   "merge": "clean",
+   "head": "3dc7d34d17d13c93b9314431cfafc98148fe901c"
+  },
+  {
+   "order": 98,
+   "repo": "unslothai/llama.cpp",
+   "number": 536,
+   "sha": "3b5f698f22a258f038655e35d0c9cf38c7727acc",
+   "subject": "Merge upstream b13121 into pin-state-hugepage",
+   "merge": "clean",
+   "head": "cfbf683343b3fac1324254fba8de016a1ceb611f"
+  },
+  {
+   "order": 99,
+   "repo": "unslothai/llama.cpp",
+   "number": 548,
+   "sha": "1c5998b9d461b6df2dd07a0767598b2b80b51ed8",
+   "subject": "CUDA: one warp per row for the F32-activation Q8_0 mat-vec at K <= 512",
+   "merge": "clean",
+   "head": "24ff2bdd0341d05a4e789babb47cbcae3f7d36fd"
+  },
+  {
+   "order": 100,
+   "repo": "unslothai/llama.cpp",
+   "number": 550,
+   "sha": "52159fe32435b12fbc215595fc8fb49b4e99efb1",
+   "subject": "CUDA: PDL early start for decode kernels",
+   "merge": "clean",
+   "head": "aece9f9e4c259795b3fbc0b883497a84ccff834e"
+  },
+  {
+   "order": 101,
+   "repo": "unslothai/llama.cpp",
+   "number": 556,
+   "sha": "d2615b3cee1763ecca1f141a137889f8e0499651",
+   "subject": "Optimize MUL_MAT_ID for MOE cache",
+   "merge": "additive",
+   "head": "437aa80959d38aab467753db04c81a407c6a7c8c"
+  },
+  {
+   "order": 102,
+   "repo": "unslothai/llama.cpp",
+   "number": 557,
+   "sha": "4d91749cf7e36b9f7fdf9b7892bf982fe3b66379",
+   "subject": "server : fuse the prompt tail only when the request starts from cached tokens",
+   "merge": "clean",
+   "head": "954ebdfd0bf92455f8f54d474d4c14bfbc6d743d"
+  },
+  {
+   "order": 103,
+   "repo": "unslothai/llama.cpp",
+   "number": 559,
+   "sha": "b9ac9002b19d2656568b081f8c4181fbc644915a",
+   "subject": "cuda : preserve fractional IQ sub-block sums in MMVQ",
+   "merge": "clean",
+   "head": "be7cf0acf19a8b139df2e07fc5b2c32b92ca2c37"
+  },
+  {
+   "order": 104,
+   "repo": "unslothai/llama.cpp",
+   "number": 560,
+   "sha": "e5319d4550c97ed1291bd8edea4df59500e23934",
+   "subject": "CUDA: a unary op writes the q8_1 src1 of the mat-vec that reads it",
+   "merge": "additive",
+   "head": "0c4be4e8a7cdf282e0de6937627a4f9bb20c7b3e"
+  },
+  {
+   "order": 105,
+   "repo": "unslothai/llama.cpp",
+   "number": 562,
+   "sha": "7c33f8cc0b83e979c56af928785e0e049b57a5ad",
+   "subject": "Merge tag b13159 into the qwen4exp MTP kv-only pin",
+   "merge": "clean",
+   "head": "4da59e73296733636e2a67f183b98f8f1b5e4cfb"
+  },
+  {
+   "order": 106,
+   "repo": "unslothai/llama.cpp",
+   "number": 563,
+   "sha": "6eb29b2435f12942a9a044c5b843a545f99b33e9",
+   "subject": "hc mix2: also fuse Q6_K / Q5_K / Q4_K / IQ4_XS up weights",
+   "merge": "additive",
+   "head": "724f89024b79340ff8687e4120ed544e08381e0c"
+  },
+  {
+   "order": 107,
+   "repo": "unslothai/llama.cpp",
+   "number": 564,
+   "sha": "d2c712c78ead8b87d1581d3f307da186380deb35",
+   "subject": "CUDA: compare the source types before replaying a kept graph capture",
+   "merge": "clean",
+   "head": "f981bf612b83f2fc038a931505f588a9f42bf163"
+  },
+  {
+   "order": 108,
+   "repo": "unslothai/llama.cpp",
+   "number": 565,
+   "sha": "f101ae846d3f497f5253798951fd438af73e45be",
+   "subject": "spec : optional adaptive draft length for DFlash2 (--spec-draft-adaptive, LLAMA_DFLASH2_ADAPT=0 kill switch)",
+   "merge": "clean",
+   "head": "f03efba814686fa24dcf7518b216e7e23a9350c7"
+  },
+  {
+   "order": 109,
+   "repo": "unslothai/llama.cpp",
+   "number": 568,
+   "sha": "56c782e9a31e8b6a092e529fe80616b479daa178",
+   "subject": "CUDA: pass the 128-byte aligned indexer top-k state by reference, MSVC rejects it by value (C2719)",
+   "merge": "clean",
+   "head": "dc66855009ec775624ec8542c549948554681934"
+  },
+  {
+   "order": 110,
+   "repo": "unslothai/llama.cpp",
+   "number": 573,
+   "sha": "b03bbde940752b7442ca04cc12b796b21f8a6164",
+   "subject": "unicode: avoid recursive regex for GPT4O combining-mark splits",
+   "merge": "clean",
+   "head": "239d301371f6f199865cab06edc86a8f832dcd5a"
+  },
+  {
+   "order": 111,
+   "repo": "unslothai/llama.cpp",
+   "number": 575,
+   "sha": "c95691e3a92031c01ec613fc54bd44e3d564b11d",
+   "subject": "speculative : reset the MTP pending hidden row for a new sequence",
+   "merge": "clean",
+   "head": "3602b640fb93fcbba59a9d5f44e023a311f3353f"
+  },
+  {
+   "order": 112,
+   "repo": "unslothai/llama.cpp",
+   "number": 577,
+   "sha": "1bc15115c379799cb3086577826fb8553cf32ca3",
+   "subject": "CUDA/HIP: limit the GDN prologue fusion to small ubatches",
+   "merge": "clean",
+   "head": "118794929c700a3f1c0376a05e4c28e798a5c812"
+  },
+  {
+   "order": 113,
+   "repo": "unslothai/llama.cpp",
+   "number": 578,
+   "sha": "10550c6b2a4b6478c1d4851a504936486f5c9f2e",
+   "subject": "metal: instantiate the MUL_MAT_ID id map for n_expert_used 1-24 and 32, use mat-vec otherwise",
+   "merge": "clean",
+   "head": "03a416eea79de19b8ad9d8c54f314a6035aa7439"
+  },
+  {
+   "order": 114,
+   "repo": "unslothai/llama.cpp",
+   "number": 579,
+   "sha": "49a4bbe7d5fd63cfa78df16da04b28428d43026e",
+   "subject": "server : trim the draft tokens cached after a stop inside an accepted draft",
+   "merge": "clean",
+   "head": "314da19feca5871bb5eccc5e12e5eb3e7789abad"
+  },
+  {
+   "order": 115,
+   "repo": "unslothai/llama.cpp",
+   "number": 581,
+   "sha": "037e011ce8b73b8f63923424ee07157b0b84ef3a",
+   "subject": "server : context checkpoints during generation",
+   "merge": "clean",
+   "head": "7ae6896d3752cf59d3cd583f65dede4e115d33f4"
+  },
+  {
+   "order": 116,
+   "repo": "unslothai/llama.cpp",
+   "number": 582,
+   "sha": "59204ee5b734811c72426a70fa880584cf7f1ae6",
+   "subject": "sampling: read the top-k candidates straight from the logits row",
+   "merge": "clean",
+   "head": "4fdc9f8001408f83d26cc62f4241b2aa3dca4233"
+  },
+  {
+   "order": 117,
+   "repo": "unslothai/llama.cpp",
+   "number": 580,
+   "sha": "dabc70e1a0d8f7a12aed7d5c4d03f1214c4488ac",
+   "subject": "speculative : fill the DFlash draft KV gap left by an M-RoPE image chunk",
+   "merge": "clean",
+   "head": "717fa93201b35c575695d5ba20920a41a31f902f"
+  },
+  {
+   "order": 118,
+   "repo": "unslothai/llama.cpp",
+   "number": 583,
+   "sha": "6767ee85488769d75f61058f58fbe489b63ce720",
+   "subject": "CUDA: fuse the F32 router mat-vec with topk-moe at one token",
+   "merge": "additive",
+   "head": "048320d1f37ef3e5bbd8492851a2e4413073ab81"
+  },
+  {
+   "order": 119,
+   "repo": "unslothai/llama.cpp",
+   "number": 584,
+   "sha": "fc61564972370f8ce4966272788b1fb8abbbdbc8",
+   "subject": "CUDA: fuse the MoE tail (expert reduction + sigmoid-gated shared expert) into one kernel",
+   "merge": "additive",
+   "head": "162bfbde5f7d0e36b12de7f974950337019b1d62"
+  },
+  {
+   "order": 120,
+   "repo": "unslothai/llama.cpp",
+   "number": 585,
+   "sha": "65c3527f28018a160bdb706ed1487bd1048cff53",
+   "subject": "Merge the repinned #562 (b13159) into the qsa all-fit pin",
+   "merge": "clean",
+   "head": "4f7821d3ea44ba80a65ce6580289594b74598159"
+  },
+  {
+   "order": 121,
+   "repo": "unslothai/llama.cpp",
+   "number": 586,
+   "sha": "705da3bf229b7bf871e6b9caa25d3aef01bf5182",
+   "subject": "CUDA: FA vec shares K/V dequantization across the GQA heads of a block at decode",
+   "merge": "clean",
+   "head": "c2901badc488f7810b591a56614dae89cd846c3c"
+  },
+  {
+   "order": 122,
+   "repo": "unslothai/llama.cpp",
+   "number": 569,
+   "sha": "f21a42af5047b21c36c07390929ec7b193025903",
+   "subject": "ggml-backend : keep the graph_optimize params layout for existing members",
+   "merge": "additive",
+   "head": "2b8c0cafe71243c071ffe6f73b1258514cbac88e"
+  },
+  {
+   "order": 123,
+   "repo": "unslothai/llama.cpp",
+   "number": 588,
+   "sha": "f8a62ebae6ad7279eb91671b779922c217f39a1a",
+   "subject": "llama: logits top-k only in the graphs of small decodes a host sampler reads",
+   "merge": "clean",
+   "head": "12c0b6b898d284dd8c44dd8fa0e385f88c706f6d"
+  },
+  {
+   "order": 124,
+   "repo": "unslothai/llama.cpp",
+   "number": 589,
+   "sha": "9c5424540f18c9e15fed4cebbecaca2cb94a76e1",
+   "subject": "Fix merge conflicts",
+   "merge": "clean",
+   "head": "25ab0070ca0ce6bd466ab5962f615e6f14c48e51"
+  },
+  {
+   "order": 125,
+   "repo": "unslothai/llama.cpp",
+   "number": 591,
+   "sha": "caf21c516b90b10686fe014d0f52bc8aa10202ea",
+   "subject": "spec : DSpark Markov-context drafts take their tokens from h_nextn, no draft sampler",
+   "merge": "clean",
+   "head": "de7c03212243c71dabdcfdda8e7622a4eb74999b"
+  },
+  {
+   "order": 126,
+   "repo": "unslothai/llama.cpp",
+   "number": 592,
+   "sha": "e67b7909d07717dcda17e6f889f259978da18884",
+   "subject": "metal : fix Q4_K dequant high-nibble scale rounding",
+   "merge": "clean",
+   "head": "c162d1f3745c41b1384aa71ea79739adeef9a733"
+  },
+  {
+   "order": 127,
+   "repo": "unslothai/llama.cpp",
+   "number": 593,
+   "sha": "38760e4456abfb86778241ed746031ab7eff30d9",
+   "subject": "ggml-cuda: 2D device copies as a kernel during graph capture so graph updates survive n_kv changes (GGML_CUDA_CPY_GRAPH_KERNEL=0 to disable)",
+   "merge": "clean",
+   "head": "b8dd0b4a31dea8f812d1324a3e46813bb1187271"
+  },
+  {
+   "order": 128,
+   "repo": "unslothai/llama.cpp",
+   "number": 596,
+   "sha": "b39c6484dbb72ab20dbc4112cbbbb7ce9d9585ad",
+   "subject": "vulkan : upload from pageable host memory through a host-visible ring",
+   "merge": "clean",
+   "head": "44f0d539657e0829b6b301341492eaea1171af75"
+  },
+  {
+   "order": 129,
+   "repo": "unslothai/llama.cpp",
+   "number": 597,
+   "sha": "4e22ac6e3c57c46367f186e3f28302b705188669",
+   "subject": "vulkan: make the flash attention flip shader opt-in on NVIDIA (GGML_VK_FA_FLIP=1)",
+   "merge": "clean",
+   "head": "c20e2d4a7d55f0b082161fce3818716d5f307cb8"
+  },
+  {
+   "order": 130,
+   "repo": "unslothai/llama.cpp",
+   "number": 599,
+   "sha": "f60a0d55b0231f57b4512a665cd6046423c8c48e",
+   "subject": "vulkan : dedicated iq4_nl mat-vec shader",
+   "merge": "clean",
+   "head": "9566bce20bd1efdc268a13d86190370eb959ce60"
+  },
+  {
+   "order": 131,
+   "repo": "unslothai/llama.cpp",
+   "number": 600,
+   "sha": "a39a7a400560f3a060c3f7c167b3b5993572e98b",
+   "subject": "vulkan : refuse flash attention masks the shaders cannot index (wider than K or padded rows)",
+   "merge": "clean",
+   "head": "1d76b2d506a7b1e32c1cab876ea72c68e8db6204"
+  },
+  {
+   "order": 132,
+   "repo": "unslothai/llama.cpp",
+   "number": 601,
+   "sha": "58a23d2da8f7ffe8728bf5d208046c8f7c9897ae",
+   "subject": "dspark : look up the whole draft block and view the anchor rows",
+   "merge": "clean",
+   "head": "9181168850135a215053ad20fd71676d3fdf0172"
+  },
+  {
+   "order": 133,
+   "repo": "unslothai/llama.cpp",
+   "number": 603,
+   "sha": "f8e95cac5f8a94bea321094897398de4a072ed90",
+   "subject": "vulkan : fused MoE expert kernels",
+   "merge": "clean",
+   "head": "d7c019f88065e60e52a0337ddc7a0ca979a9a475"
+  },
+  {
+   "order": 134,
+   "repo": "unslothai/llama.cpp",
+   "number": 605,
+   "sha": "d4e47ead11d48eab2b373366299d11ab75762390",
+   "subject": "vulkan : capture reuse, drop the ready gate check removed upstream in b13170",
+   "merge": "clean",
+   "head": "9f63bf8d37df427e2dae428bc6d6982cffb3d19a"
+  },
+  {
+   "order": 135,
+   "repo": "unslothai/llama.cpp",
+   "number": 606,
+   "sha": "7841f27efbccee67ec224d057c8040c76cd3ace3",
+   "subject": "CUDA: sparse FA gather for 2-4 query verify batches from 4096 cells",
+   "merge": "clean",
+   "head": "78f14ebeaad714043a14b870405f623544333474"
+  },
+  {
+   "order": 136,
+   "repo": "unslothai/llama.cpp",
+   "number": 607,
+   "sha": "44952350e7fe75d5062b8a973a76ac75732da04c",
+   "subject": "server : skip the per-step speculative prompt copy when no drafter reads it",
+   "merge": "clean",
+   "head": "093b630ca8360650678344348f9e8b0b2f6b8e17"
+  },
+  {
+   "order": 137,
+   "repo": "unslothai/llama.cpp",
+   "number": 608,
+   "sha": "314ca788b3e430733f7713a0f555a382d653eca2",
+   "subject": "Parse the final scale delimiter in LoRA and control vector paths",
+   "merge": "clean",
+   "head": "10b2dd86359a97d136d7fc8ce988d66150f86bc4"
+  },
+  {
+   "order": 138,
+   "repo": "unslothai/llama.cpp",
+   "number": 610,
+   "sha": "922007d4254a309159609301fadc0366129f5a74",
+   "subject": "CUDA: keep multi-GPU splits out of the idle clock state on Windows",
+   "merge": "additive",
+   "head": "d51f863ceb8a50f6e16aaf00788dd7dc35da0d68"
+  },
+  {
+   "order": 139,
+   "repo": "unslothai/llama.cpp",
+   "number": 611,
+   "sha": "de2ecd7ab9a6c108885e232496057dbad3abcdc3",
+   "subject": "CUDA: one warp per row for short BF16 rows in mul_mat_vec_f",
+   "merge": "additive",
+   "head": "0c3a4bd86bcbdfdf1712bb1ffe2dbfe5e760890b"
+  },
+  {
+   "order": 140,
+   "repo": "unslothai/llama.cpp",
+   "number": 612,
+   "sha": "390e1d6e960dc431453bacdca4deb0508973514a",
+   "subject": "CUDA: fuse the Gemma 4 FFN tail norms into one kernel",
+   "merge": "clean",
+   "head": "288112308c2a0bee9365ed90b6a4b4be47b76e6f"
+  },
+  {
+   "order": 141,
+   "repo": "unslothai/llama.cpp",
+   "number": 613,
+   "sha": "0ca9db6d661bcc6dbb84df3acd1cd735f648f273",
+   "subject": "CUDA: fuse the GDN conv state kernel for prompt batches",
+   "merge": "clean",
+   "head": "78c7957cfb5ea1578d7762252d4edabd30b02060"
+  },
+  {
+   "order": 142,
+   "repo": "unslothai/llama.cpp",
+   "number": 614,
+   "sha": "4368366aa9171993b8b9975d7f03f5ab6ace0f0f",
+   "subject": "llama : MTP device h-rows: queue the row upload and the reader's wait on the device",
+   "merge": "clean",
+   "head": "64b87542d7bf0ef4920ee5805a4a7ea36f68b689"
+  },
+  {
+   "order": 143,
+   "repo": "unslothai/llama.cpp",
+   "number": 615,
+   "sha": "8b6ba091a56a3ca57a17d481befb4b244041003b",
+   "subject": "kv-cache : keep non-finite K/V rows out of float caches",
+   "merge": "additive",
+   "head": "73e47ee0a6d7c52badda2151710a69a8bcc5b3ad"
+  },
+  {
+   "order": 144,
+   "repo": "unslothai/llama.cpp",
+   "number": 616,
+   "sha": "3a9adc1f0181379df7195f5337489b44f52799d9",
+   "subject": "CUDA/HIP: fuse the Gemma 4 one-token attention tail launches",
+   "merge": "additive",
+   "head": "010e0ff2b8974ee829998c8b6dae62f421c63c23"
+  },
+  {
+   "order": 145,
+   "repo": "unslothai/llama.cpp",
+   "number": 617,
+   "sha": "2f44fb13be5c1cb6548afa2c4d8bf58c977799f0",
+   "subject": "HIP hc mix: up to 5 tokens",
+   "merge": "clean",
+   "head": "dd8662b9c40c07459e52356a4337693836c689f4"
+  },
+  {
+   "order": 146,
+   "repo": "unslothai/llama.cpp",
+   "number": 618,
+   "sha": "a9932c844939293156ceff650ca8c27173a46935",
+   "subject": "CUDA: run the Qwen4 attention projections on a second stream beside the QSA indexer",
+   "merge": "clean",
+   "head": "3d7bfd65801809b33ac87e30c445efe0ec6620d8"
+  }
+ ]
+}
