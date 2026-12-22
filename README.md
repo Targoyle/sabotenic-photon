@@ -234,6 +234,6 @@ With `--dry-run` at the end, each command prints the launch options and environm
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The patch changes only MIT-licensed files of llama.cpp.
+MIT. See [LICENSE](LICENSE). The patch changes only MIT-licensed files of llama.cpp, whose copyright notice is in [NOTICE](NOTICE).
 
 The Unsloth fork contains AGPL-3.0-only files, four of them in the CUDA backend (`copy-regions.cu`, `copy-regions.cuh`, `moe-cache.cu`, `moe-cache.cuh` under `ggml/src/ggml-cuda/`). A binary built from that tree therefore falls under the AGPL. This repository contains no binaries.

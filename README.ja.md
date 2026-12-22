@@ -234,6 +234,6 @@ python sabotenic-photon/figures/plot.py --results out --out out/speed.svg
 
 ## ライセンス
 
-MIT ライセンスです。詳細は [LICENSE](LICENSE) を参照してください。パッチが変更するのは llama.cpp の MIT ライセンスのファイルだけです。
+MIT ライセンスです。詳細は [LICENSE](LICENSE) を参照してください。パッチが変更するのは llama.cpp の MIT ライセンスのファイルだけで、その著作権表示は [NOTICE](NOTICE) にあります。
 
 Unsloth フォークには AGPL-3.0-only のファイルが含まれており、そのうち 4 つは CUDA バックエンドに属します（`ggml/src/ggml-cuda/` の `copy-regions.cu`・`copy-regions.cuh`・`moe-cache.cu`・`moe-cache.cuh`）。そのため、このツリーからビルドしたバイナリには AGPL が適用されます。このリポジトリにバイナリは含まれていません。
